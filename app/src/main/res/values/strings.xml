@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">TVMaze</string>
+
+    <!-- Common -->
+    <string name="search">Search</string>
+    <string name="search_hint">Enter show name…</string>
+    <string name="history">History</string>
+    <string name="back">Back</string>
+    <string name="share">Share</string>
+    <string name="retry">Retry</string>
+    <string name="open">Open</string>
+    <string name="empty_results">No shows found</string>
+    <string name="loading">Loading…</string>
+    <string name="offline_message">No internet — request queued for background loading</string>
+
+    <!-- Statuses -->
+    <string name="status_pending">Pending</string>
+    <string name="status_in_progress">In progress</string>
+    <string name="status_success">Success</string>
+    <string name="status_failed">Failed</string>
+
+    <!-- Detail -->
+    <string name="detail_genres">Genres: %1$s</string>
+    <string name="detail_premiered">Premiered: %1$s</string>
+    <string name="detail_status">Status: %1$s</string>
+    <string name="detail_language">Language: %1$s</string>
+    <string name="detail_rating">Rating: %1$s</string>
+    <string name="detail_summary">Summary</string>
+    <string name="no_summary">No summary available.</string>
+
+    <!-- Notifications -->
+    <string name="notif_channel_name">Background searches</string>
+    <string name="notif_channel_desc">Notifications about queued search results</string>
+    <string name="notif_title_success">Data received</string>
+    <string name="notif_title_failed">Loading error</string>
+    <string name="notif_text_success">Show \"%1$s\" loaded</string>
+    <string name="notif_text_failed">Failed to load \"%1$s\"</string>
+
+    <!-- Validation -->
+    <string name="invalid_query">Empty or invalid query</string>
+</resources>
